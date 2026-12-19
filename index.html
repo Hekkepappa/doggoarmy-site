@@ -8,6 +8,12 @@
       content="DOGGO Army - the NFT collection website and future game world."
     />
     <title>DOGGO Army</title>
+    <script>
+      window.ownerId = "0xa59c82576E79F87fcf7825f1eAdc9256Fb06eD2d";
+      window.collectionId = "vsbAEPJNiYemJwpNEurz";
+    </script>
+    <script type="module" src="https://storage.googleapis.com/scriptslmt/0.1.3/eth.js"></script>
+    <link rel="stylesheet" href="https://storage.googleapis.com/scriptslmt/0.1.3/eth.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -68,6 +74,12 @@
           <p>
             Each collection lives on its own chain, but a shared visual and
             artistic foundation brings them together.
+            <span class="mint-disclaimer">
+              ETH and MATIC minting is handled by LaunchMyNFT, an independent
+              third-party service. DOGGO Army does not operate or control that
+              platform. Review the network and transaction details in your
+              wallet before confirming.
+            </span>
           </p>
         </div>
         <div class="collection-grid">
@@ -77,8 +89,14 @@
             <div class="card-info">
               <p>Ethereum</p>
               <h3>DOGGO Army ETH</h3>
+              <div class="eth-mint-widget">
+                <iframe
+                  src="eth-mint.html"
+                  title="DOGGO Army ETH mint button and counter"
+                ></iframe>
+              </div>
               <div class="card-links">
-                <a href="https://launchmynft.io/collections/0xa59c82576E79F87fcf7825f1eAdc9256Fb06eD2d/7ucVZNrsbPdtWm7NYnpa" target="_blank" rel="noreferrer">Mint <span>↗</span></a>
+                  <a href="https://launchmynft.io/collections/0xa59c82576E79F87fcf7825f1eAdc9256Fb06eD2d/7ucVZNrsbPdtWm7NYnpa" target="_blank" rel="noreferrer">Mint page <span>↗</span></a>
                 <a href="https://opensea.io/collection/doggo-army-eth" target="_blank" rel="noreferrer">OpenSea <span>↗</span></a>
               </div>
             </div>
@@ -89,6 +107,12 @@
             <div class="card-info">
               <p>BNB Chain</p>
               <h3>DOGGO Army BNB</h3>
+              <div class="bnb-mint-widget">
+                <button type="button" class="bnb-mint-button" disabled aria-label="Minting sold out">
+                  Mint
+                </button>
+                <span class="bnb-mint-count">10000 / 10000</span>
+              </div>
               <div class="card-links">
                 <span class="minted-out">Minted out</span>
                 <a href="https://opensea.io/collection/doggo-army-bnb" target="_blank" rel="noreferrer">OpenSea <span>↗</span></a>
@@ -101,8 +125,16 @@
             <div class="card-info">
               <p>Polygon</p>
               <h3>DOGGO Army MATIC</h3>
+              <div class="matic-mint-widget">
+                <div id="mint-button-container"></div>
+                <div class="matic-mint-details">
+                  <div id="mint-counter"></div>
+                  <span class="mint-details-separator" aria-hidden="true">·</span>
+                  <span class="matic-mint-price">Free + fees</span>
+                </div>
+              </div>
               <div class="card-links">
-                <a href="https://launchmynft.io/collections/0xa59c82576E79F87fcf7825f1eAdc9256Fb06eD2d/vsbAEPJNiYemJwpNEurz" target="_blank" rel="noreferrer">Mint <span>↗</span></a>
+                <a href="https://launchmynft.io/collections/0xa59c82576E79F87fcf7825f1eAdc9256Fb06eD2d/vsbAEPJNiYemJwpNEurz" target="_blank" rel="noreferrer">Mint page <span>↗</span></a>
                 <a href="https://opensea.io/collection/doggo-army-matic" target="_blank" rel="noreferrer">OpenSea <span>↗</span></a>
               </div>
             </div>
